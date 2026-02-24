@@ -1,37 +1,37 @@
-# Tennyson.AI
+# 🤖 Tennyson.AI
 
-An intelligent conversational AI platform featuring multiple distinct personalities powered by advanced language models.
+> An intelligent conversational AI platform with multiple distinct personalities powered by advanced language models.
 
-## Overview
+## ✨ Overview
 
 Tennyson.AI is a modern web application that provides users with access to multiple unique conversational companions, each with their own personality, speaking style, and areas of expertise. Built with cutting-edge web technologies, it offers a seamless and personalized chat experience with persistent memory across conversations.
 
-## Key Features
+## 🎯 Key Features
 
-- **Multiple AI Personalities** - Interact with distinct AI companions, each with unique traits and expertise
-- **Persistent Memory** - Conversations are remembered across sessions using advanced memory systems
-- **File Upload Support** - Share images and documents during conversations
-- **Real-time Streaming** - Natural conversation flow with streaming responses
-- **Responsive Design** - Optimized for desktop, tablet, and mobile devices
-- **Message Management** - Edit and regenerate messages as needed
-- **Local Storage** - Privacy-focused conversation storage
+- **🎭 Multiple AI Personalities** - Interact with distinct AI companions, each with unique traits and expertise
+- **💾 Persistent Memory** - Conversations are remembered across sessions using advanced memory systems
+- **📁 File Upload Support** - Share images and documents during conversations
+- **⚡ Real-time Streaming** - Natural conversation flow with streaming responses
+- **📱 Responsive Design** - Optimized for desktop, tablet, and mobile devices
+- **✏️ Message Management** - Edit and regenerate messages as needed
+- **🔒 Local Storage** - Privacy-focused conversation storage
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 ### Frontend
-- Next.js 15.2 with App Router
-- React 19
-- TypeScript 5
-- TailwindCSS 4.1
-- ShadCN/UI Components
+- **Next.js** 15.2 with App Router
+- **React** 19
+- **TypeScript** 5
+- **TailwindCSS** 4.1
+- **ShadCN/UI** Components
 
 ### Backend & Services
-- Google Gemini 2.0 API
-- Mem0 for memory management
-- Cloudinary for media storage
-- Vercel for deployment
+- **Google Gemini** 2.0 API
+- **Mem0** for memory management
+- **Cloudinary** for media storage
+- **Vercel** for deployment
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - Node.js 18+
@@ -41,8 +41,8 @@ Tennyson.AI is a modern web application that provides users with access to multi
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/tennyson-ai.git
-cd tennyson-ai
+git clone https://github.com/Dev10-sys/Tennyson.AI.git
+cd Tennyson.AI
 ```
 
 2. Install dependencies:
@@ -71,7 +71,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Available Scripts
+## 📝 Available Scripts
 
 - `npm run dev` - Start development server
 - `npm run build` - Build for production
@@ -79,7 +79,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - `npm run lint` - Run ESLint
 - `npm run type-check` - Check TypeScript types
 
-## Project Structure
+## 📂 Project Structure
 
 ```
 ├── app/                    # Next.js app directory
@@ -95,7 +95,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 └── public/                # Static assets
 ```
 
-## Environment Variables
+## 🔐 Environment Variables
 
 ```env
 GOOGLE_GENERATIVE_AI_API_KEY    # Google Gemini API key
@@ -105,7 +105,7 @@ CLOUDINARY_API_SECRET           # Cloudinary API secret
 MEM0_API_KEY                    # Mem0 API key
 ```
 
-## Deployment
+## 🌐 Deployment
 
 Deploy on Vercel:
 
@@ -119,21 +119,21 @@ Or use Vercel CLI:
 vercel --prod
 ```
 
-## Browser Support
+## 🌍 Browser Support
 
 - Chrome/Edge (latest)
 - Firefox (latest)
 - Safari (latest)
 - Mobile browsers
 
-## License
+## 📄 License
 
-MIT License - see LICENSE file for details
+MIT License
 
-## Support
+## 💬 Support
 
 For issues or questions, please open an issue on GitHub.
 
 ---
 
-Built with modern web technologies for a seamless conversational experience.
+Built with modern web technologies for a seamless conversational experience. ✨
