@@ -1,12 +1,12 @@
 {
   "name": "tennyson-ai",
-  "version": "2.0.0",
-  "description": "Your intelligent AI companion with multiple personalities - Chat with custom AI avatars",
-  "author": "Tennyson Technologies",
+  "version": "1.0.0",
+  "description": "An intelligent conversational AI platform with multiple distinct personalities. Chat with custom AI avatars powered by advanced language models.",
+  "author": "Your Name",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tennyson-ai/tennyson-ai.git"
+    "url": "https://github.com/yourusername/tennyson-ai.git"
   },
   "homepage": "https://tennyson-ai.vercel.app",
   "private": true,
