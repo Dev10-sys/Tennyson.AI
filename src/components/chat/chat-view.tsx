@@ -334,6 +334,7 @@ export function ChatViewNew({
                                           </div>
                                         </div>
                                       </div>
+                                      {/* eslint-disable-next-line @next/next/no-img-element */}
                                       <img
                                         src={file.url}
                                         alt={file.originalName}
@@ -456,6 +457,7 @@ export function ChatViewNew({
                       className="flex items-center space-x-2 bg-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-200"
                     >
                       {file.resourceType === "image" ? (
+                        // eslint-disable-next-line @next/next/no-img-element
                         <img
                           src={file.url}
                           alt={file.originalName}

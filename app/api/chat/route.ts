@@ -7,7 +7,11 @@ export const maxDuration = 30;
 
 export async function POST(req: Request) {
   try {
-    const { messages, userId = "default_user", systemPrompt: customSystemPrompt } = await req.json();
+    const {
+      messages,
+      userId = "default_user",
+      systemPrompt: customSystemPrompt,
+    } = await req.json();
 
     // Convert UI messages to core messages format with file support
     const coreMessages = await Promise.all(

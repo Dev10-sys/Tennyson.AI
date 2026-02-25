@@ -2,7 +2,7 @@
 
 export type AvatarGender = "male" | "female" | "neutral";
 
-export type AvatarPersonality = 
+export type AvatarPersonality =
   | "hinata"
   | "naruto"
   | "gojo"

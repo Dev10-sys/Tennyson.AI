@@ -7,7 +7,8 @@ import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
   title: "Tennyson.AI - Your Intelligent AI Companion",
-  description: "Chat with multiple AI personalities - Your personal AI companion with custom avatars",
+  description:
+    "Chat with multiple AI personalities - Your personal AI companion with custom avatars",
   generator: "Tennyson Technologies",
   icons: {
     icon: "/favicon.svg",

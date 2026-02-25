@@ -19,7 +19,10 @@ interface AvatarSwitcherProps {
   onSwitch: (avatar: Avatar) => void;
 }
 
-export function AvatarSwitcher({ currentAvatar, onSwitch }: AvatarSwitcherProps) {
+export function AvatarSwitcher({
+  currentAvatar,
+  onSwitch,
+}: AvatarSwitcherProps) {
   const [open, setOpen] = useState(false);
 
   const handleSwitch = (avatar: Avatar) => {
@@ -42,7 +45,7 @@ export function AvatarSwitcher({ currentAvatar, onSwitch }: AvatarSwitcherProps)
           </DialogTitle>
         </DialogHeader>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 mt-4">
-          {AVATARS.map((avatar) => (
+          {AVATARS.map(avatar => (
             <Card
               key={avatar.id}
               className={`p-4 cursor-pointer transition-all hover:scale-105 ${
@@ -51,18 +54,24 @@ export function AvatarSwitcher({ currentAvatar, onSwitch }: AvatarSwitcherProps)
                   : "hover:bg-zinc-800/50"
               }`}
               style={{
-                borderColor: currentAvatar.id === avatar.id ? avatar.color : undefined,
+                borderColor:
+                  currentAvatar.id === avatar.id ? avatar.color : undefined,
               }}
               onClick={() => handleSwitch(avatar)}
             >
               <div className="text-center">
                 <div className="text-4xl mb-2">{avatar.image}</div>
-                <h3 className="text-lg font-semibold mb-1" style={{ color: avatar.color }}>
+                <h3
+                  className="text-lg font-semibold mb-1"
+                  style={{ color: avatar.color }}
+                >
                   {avatar.name}
                 </h3>
-                <p className="text-xs text-zinc-400 mb-2">{avatar.description}</p>
+                <p className="text-xs text-zinc-400 mb-2">
+                  {avatar.description}
+                </p>
                 <div className="flex flex-wrap gap-1 justify-center">
-                  {avatar.traits.slice(0, 2).map((trait) => (
+                  {avatar.traits.slice(0, 2).map(trait => (
                     <Badge
                       key={trait}
                       variant="outline"

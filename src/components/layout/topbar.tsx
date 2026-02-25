@@ -20,7 +20,9 @@ export function Topbar({ onMobileMenuToggle }: TopbarProps) {
         </Button>
       </div>
       <div className="flex items-center gap-2">
-        <span className="font-semibold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">Tennyson.AI</span>
+        <span className="font-semibold bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+          Tennyson.AI
+        </span>
         <ChevronDown className="h-4 w-4 text-zinc-400" />
       </div>
 

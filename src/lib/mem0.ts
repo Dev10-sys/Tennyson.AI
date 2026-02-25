@@ -7,28 +7,32 @@ interface Message {
 }
 
 class Mem0Service {
-  private client: MemoryClient;
+  private client: MemoryClient | null = null;
 
-  constructor() {
-    if (!process.env.MEM0_API_KEY) {
-      throw new Error("MEM0_API_KEY environment variable is required");
+  private getClient() {
+    if (!this.client) {
+      if (!process.env.MEM0_API_KEY) {
+        throw new Error("MEM0_API_KEY environment variable is required");
+      }
+
+      this.client = new MemoryClient({
+        apiKey: process.env.MEM0_API_KEY,
+      });
     }
-
-    this.client = new MemoryClient({
-      apiKey: process.env.MEM0_API_KEY,
-    });
+    return this.client;
   }
 
   // Store conversation and extract memories
   async storeConversation(userId: string, messages: Message[]) {
     try {
+      const client = this.getClient();
       // Convert to Mem0 message format
       const mem0Messages = messages.map(m => ({
         role: m.role,
         content: m.content,
       }));
 
-      const result = await this.client.add(mem0Messages, {
+      const result = await client.add(mem0Messages, {
         user_id: userId,
         metadata: {
           timestamp: new Date().toISOString(),
@@ -47,7 +51,8 @@ class Mem0Service {
   // Get relevant memories for current conversation
   async getRelevantMemories(userId: string, query: string, limit = 5) {
     try {
-      const memories = await this.client.search(query, {
+      const client = this.getClient();
+      const memories = await client.search(query, {
         user_id: userId,
         limit,
       });
@@ -67,7 +72,8 @@ class Mem0Service {
   // Get all user memories
   async getAllUserMemories(userId: string) {
     try {
-      const memories = await this.client.getAll({ user_id: userId });
+      const client = this.getClient();
+      const memories = await client.getAll({ user_id: userId });
 
       return memories.map((memory: any) => ({
         content: memory.memory || memory.text || "",
@@ -83,7 +89,8 @@ class Mem0Service {
   // Delete specific memory
   async deleteMemory(memoryId: string) {
     try {
-      await this.client.delete(memoryId);
+      const client = this.getClient();
+      await client.delete(memoryId);
       return true;
     } catch (error) {
       console.error("Failed to delete memory:", error);
@@ -94,7 +101,8 @@ class Mem0Service {
   // Update specific memory
   async updateMemory(memoryId: string, newContent: string) {
     try {
-      const result = await this.client.update(memoryId, newContent);
+      const client = this.getClient();
+      const result = await client.update(memoryId, newContent);
       return result;
     } catch (error) {
       console.error("Failed to update memory:", error);

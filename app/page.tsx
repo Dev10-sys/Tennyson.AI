@@ -29,7 +29,7 @@ export default function Page() {
   useEffect(() => {
     const savedAvatar = localStorage.getItem("tennyson-selected-avatar");
     const savedCustomName = localStorage.getItem("tennyson-avatar-custom-name");
-    
+
     if (savedAvatar) {
       const avatar = AVATARS.find(a => a.id === savedAvatar);
       if (avatar) {
@@ -199,7 +199,8 @@ export default function Page() {
     setIsLoading(true);
 
     // Add avatar's system prompt
-    const systemPrompt = selectedAvatar?.systemPrompt || "You are a helpful assistant.";
+    const systemPrompt =
+      selectedAvatar?.systemPrompt || "You are a helpful assistant.";
 
     try {
       const response = await fetch("/api/chat", {

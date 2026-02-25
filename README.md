@@ -19,6 +19,7 @@ Tennyson.AI is a modern web application that provides users with access to multi
 ## 🛠️ Technology Stack
 
 ### Frontend
+
 - **Next.js** 15.2 with App Router
 - **React** 19
 - **TypeScript** 5
@@ -26,6 +27,7 @@ Tennyson.AI is a modern web application that provides users with access to multi
 - **ShadCN/UI** Components
 
 ### Backend & Services
+
 - **Google Gemini** 2.0 API
 - **Mem0** for memory management
 - **Cloudinary** for media storage
@@ -34,28 +36,33 @@ Tennyson.AI is a modern web application that provides users with access to multi
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js 18+
 - npm or yarn
 
 ### Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/Dev10-sys/Tennyson.AI.git
 cd Tennyson.AI
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
 
 3. Set up environment variables:
+
 ```bash
 cp .env.example .env.local
 ```
 
 4. Add your API keys to `.env.local`:
+
 ```env
 GOOGLE_GENERATIVE_AI_API_KEY=your_key
 CLOUDINARY_CLOUD_NAME=your_cloud_name
@@ -65,6 +72,7 @@ MEM0_API_KEY=your_mem0_key
 ```
 
 5. Start development server:
+
 ```bash
 npm run dev
 ```
@@ -115,6 +123,7 @@ Deploy on Vercel:
 4. Deploy
 
 Or use Vercel CLI:
+
 ```bash
 vercel --prod
 ```

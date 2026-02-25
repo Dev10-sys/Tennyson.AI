@@ -15,11 +15,12 @@ interface AvatarSelectorProps {
 export function AvatarSelector({ onSelect }: AvatarSelectorProps) {
   const [selectedAvatar, setSelectedAvatar] = useState<Avatar | null>(null);
   const [customName, setCustomName] = useState("");
-  const [filter, setFilter] = useState<"all" | "male" | "female" | "neutral">("all");
+  const [filter, setFilter] = useState<"all" | "male" | "female" | "neutral">(
+    "all"
+  );
 
-  const filteredAvatars = filter === "all" 
-    ? AVATARS 
-    : AVATARS.filter(a => a.gender === filter);
+  const filteredAvatars =
+    filter === "all" ? AVATARS : AVATARS.filter(a => a.gender === filter);
 
   const handleSelect = () => {
     if (selectedAvatar) {
@@ -73,7 +74,7 @@ export function AvatarSelector({ onSelect }: AvatarSelectorProps) {
 
         {/* Avatar Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
-          {filteredAvatars.map((avatar) => (
+          {filteredAvatars.map(avatar => (
             <Card
               key={avatar.id}
               className={`p-6 cursor-pointer transition-all hover:scale-105 ${
@@ -82,18 +83,24 @@ export function AvatarSelector({ onSelect }: AvatarSelectorProps) {
                   : "hover:bg-zinc-800/50"
               }`}
               style={{
-                borderColor: selectedAvatar?.id === avatar.id ? avatar.color : undefined,
+                borderColor:
+                  selectedAvatar?.id === avatar.id ? avatar.color : undefined,
               }}
               onClick={() => setSelectedAvatar(avatar)}
             >
               <div className="text-center">
                 <div className="text-6xl mb-3">{avatar.image}</div>
-                <h3 className="text-xl font-semibold mb-2" style={{ color: avatar.color }}>
+                <h3
+                  className="text-xl font-semibold mb-2"
+                  style={{ color: avatar.color }}
+                >
                   {avatar.name}
                 </h3>
-                <p className="text-sm text-zinc-400 mb-3">{avatar.description}</p>
+                <p className="text-sm text-zinc-400 mb-3">
+                  {avatar.description}
+                </p>
                 <div className="flex flex-wrap gap-1 justify-center">
-                  {avatar.traits.slice(0, 3).map((trait) => (
+                  {avatar.traits.slice(0, 3).map(trait => (
                     <Badge
                       key={trait}
                       variant="outline"
@@ -118,7 +125,7 @@ export function AvatarSelector({ onSelect }: AvatarSelectorProps) {
               </label>
               <Input
                 value={customName}
-                onChange={(e) => setCustomName(e.target.value)}
+                onChange={e => setCustomName(e.target.value)}
                 placeholder={`Default: ${selectedAvatar.name}`}
                 className="bg-zinc-900 border-zinc-700"
               />

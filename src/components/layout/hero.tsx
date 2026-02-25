@@ -102,6 +102,7 @@ function SearchBar({
               className="flex items-center space-x-2 bg-white/10 rounded-lg px-3 py-2 text-sm"
             >
               {file.resourceType === "image" ? (
+                // eslint-disable-next-line @next/next/no-img-element
                 <img
                   src={file.url}
                   alt={file.originalName}
@@ -275,7 +276,8 @@ export function Hero({
           Welcome to Tennyson.AI
         </h1>
         <p className="mt-4 text-zinc-300 max-w-2xl mx-auto">
-          Experience conversations with intelligent AI companions featuring unique personalities and styles.
+          Experience conversations with intelligent AI companions featuring
+          unique personalities and styles.
         </p>
 
         <div className="mt-10 space-y-6">

@@ -322,23 +322,31 @@ export function Sidebar({
       {selectedAvatar && (
         <div className="p-3 border-t border-white/10 flex-shrink-0">
           <div className="flex items-center gap-3 rounded-lg px-3 py-2 bg-white/5">
-            <div 
+            <div
               className="w-10 h-10 rounded-full flex items-center justify-center text-2xl"
-              style={{ backgroundColor: `${selectedAvatar.color}20`, border: `2px solid ${selectedAvatar.color}` }}
+              style={{
+                backgroundColor: `${selectedAvatar.color}20`,
+                border: `2px solid ${selectedAvatar.color}`,
+              }}
             >
               {selectedAvatar.image}
             </div>
             <div className="flex-1 min-w-0">
-              <div className="text-sm font-medium truncate" style={{ color: selectedAvatar.color }}>
+              <div
+                className="text-sm font-medium truncate"
+                style={{ color: selectedAvatar.color }}
+              >
                 {customAvatarName || selectedAvatar.name}
               </div>
-              <div className="text-xs text-zinc-400 truncate">{selectedAvatar.personality}</div>
+              <div className="text-xs text-zinc-400 truncate">
+                {selectedAvatar.personality}
+              </div>
             </div>
           </div>
           {onAvatarChange && (
             <div className="mt-2">
-              <AvatarSwitcher 
-                currentAvatar={selectedAvatar} 
+              <AvatarSwitcher
+                currentAvatar={selectedAvatar}
                 onSwitch={onAvatarChange}
               />
             </div>
